@@ -643,12 +643,13 @@
 
     /* Encuadre optimizado para las láminas reales del catálogo */
     .product-media img {
-      width: 100%;
-      aspect-ratio: 4 / 3;
-      object-fit: cover;
-      object-position: center 22%;
-      transition: transform 0.5s ease;
-    }
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    object-position: center;
+    transition: transform 0.5s ease;
+}
 
     .product-card:hover .product-media img {
       transform: scale(1.03);
